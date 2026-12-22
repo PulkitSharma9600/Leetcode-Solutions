@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0035-search-insert-position) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0229-majority-element-ii](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
 | [0875-koko-eating-bananas](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
@@ -42,5 +43,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
 | [0904-fruit-into-baskets](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0904-fruit-into-baskets) |
+## Sorting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
