@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0035-search-insert-position) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0229-majority-element-ii](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
+| [0283-move-zeroes](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0875-koko-eating-bananas](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
@@ -57,4 +58,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/PulkitSharma9600/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
