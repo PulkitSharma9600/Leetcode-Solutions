@@ -8,7 +8,6 @@ public:
                 swap(nums[j],nums[i]);
                 i++;
             }
-        }
-        
+        } 
     }
 };
